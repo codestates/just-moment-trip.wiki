@@ -21,7 +21,7 @@ chore: 패키지 매니저 구성, 빌드 작업 업데이트. 코드의 변경�
 commit -m "feat : Login"
 ```
 ### About Lint
-* 프론트엔드/백엔드 각 포지션이 논의 후 정함.
+* Airbnb
 
 # About GitHub
 ### About Issue
