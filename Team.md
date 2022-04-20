@@ -1,5 +1,5 @@
 
- **윤기혁**
+ **윤기혁** (팀장)
  - position: front-end
  - Github: [Yquick](https://github.com/Yquick)
 
