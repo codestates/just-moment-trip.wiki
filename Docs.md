@@ -13,3 +13,6 @@
 
  ### API
   [API](https://manseon.gitbook.io/api-docs/reference/api-reference/just-moment-trip)
+
+ ### DBdiagram
+  [DBdiagram] (https://dbdiagram.io/d/624b8f7bd043196e39f587a3)
