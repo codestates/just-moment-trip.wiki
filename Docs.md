@@ -16,3 +16,7 @@
 
  ### DBdiagram
   [DBdiagram](https://dbdiagram.io/d/624b8f7bd043196e39f587a3)
+
+### Architecture Diagram
+<img width="796" alt="Screen Shot 2022-04-21 at 10 30 57" src="https://user-images.githubusercontent.com/95616448/164353680-56a9a1fc-8de5-4222-9c58-0f76a1b6bf1a.png">
+
